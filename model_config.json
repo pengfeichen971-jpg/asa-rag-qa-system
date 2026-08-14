@@ -1,0 +1,10 @@
+{
+  "generator": "deepseek-chat when DEEPSEEK_API_KEY is set, otherwise local-deterministic-template",
+  "embedding": "local-hash-vector-256d",
+  "reranker": "local-cross-encoder-style-rules",
+  "intent_classifier": "rule-probability-router",
+  "temperature": 0,
+  "external_api_required": false,
+  "deepseek_base_url": "https://api.deepseek.com",
+  "deepseek_model_env": "DEEPSEEK_MODEL"
+}

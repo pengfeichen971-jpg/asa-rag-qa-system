@@ -1,0 +1,5 @@
+# 客户原始数据与索引产物（不入库）
+data/raw/
+data/indexes/
+*.log
+__pycache__/

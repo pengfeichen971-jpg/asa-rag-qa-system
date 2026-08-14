@@ -1,0 +1,8 @@
+{
+  "os": "Windows",
+  "runtime": "Codex bundled Python",
+  "cpu": "local",
+  "gpu_required": false,
+  "elasticsearch_required_for_demo": false,
+  "milvus_required_for_demo": false
+}

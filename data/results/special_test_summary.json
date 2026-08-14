@@ -1,0 +1,10 @@
+{
+  "total_special_tests": 24,
+  "pass_rate": 0.9167,
+  "by_type": {
+    "ABSTENTION": 1.0,
+    "ACCESS": 0.8333,
+    "CONFLICT": 0.8333,
+    "TECHNICAL": 1.0
+  }
+}
